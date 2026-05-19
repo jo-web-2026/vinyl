@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VINYL FOCUS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app" id="app">
+      <header class="topbar" aria-label="Application header">
+        <div class="mini-record" aria-hidden="true">
+          <span></span>
+        </div>
+        <h1>VINYL FOCUS</h1>
+        <button class="sound-button" type="button" id="muteButton" aria-label="Mute piano melody" aria-pressed="false">
+          <span class="sound-glyph" aria-hidden="true">
+            <span class="speaker"></span>
+            <span class="wave wave-one"></span>
+            <span class="wave wave-two"></span>
+            <span class="mute-slash"></span>
+          </span>
+        </button>
+      </header>
+
+      <section class="player" aria-label="Pomodoro timer">
+        <div class="record-stage">
+          <div class="record" id="record" aria-hidden="true">
+            <div class="vinyl-surface"></div>
+          </div>
+
+          <svg class="progress-ring" viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="progress-track" cx="60" cy="60" r="52"></circle>
+            <circle class="progress-value" id="progressCircle" cx="60" cy="60" r="52"></circle>
+          </svg>
+
+          <div class="record-label" aria-live="polite">
+            <p class="session-label">FOCUS SESSION</p>
+            <p class="timer" id="timerDisplay">25:00</p>
+            <span class="label-rule"></span>
+            <p class="session-type">Pomodoro</p>
+          </div>
+
+          <svg class="tonearm" viewBox="0 0 160 430" aria-hidden="true">
+            <defs>
+              <linearGradient id="armMetal" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0" stop-color="#050505" />
+                <stop offset="0.25" stop-color="#878787" />
+                <stop offset="0.48" stop-color="#f0f0f0" />
+                <stop offset="0.65" stop-color="#4d4d4d" />
+                <stop offset="1" stop-color="#060606" />
+              </linearGradient>
+              <radialGradient id="pivotGlow" cx="45%" cy="35%" r="65%">
+                <stop offset="0" stop-color="#5f5f5f" />
+                <stop offset="0.45" stop-color="#191919" />
+                <stop offset="1" stop-color="#040404" />
+              </radialGradient>
+            </defs>
+            <circle class="pivot-outer" cx="112" cy="54" r="48"></circle>
+            <circle class="pivot-mid" cx="112" cy="54" r="31"></circle>
+            <circle class="pivot-inner" cx="112" cy="54" r="18"></circle>
+            <path class="arm-shadow" d="M112 72 C104 132 105 176 96 223 C84 287 112 327 78 384"></path>
+            <path class="arm-tube" d="M112 72 C104 132 105 176 96 223 C84 287 112 327 78 384"></path>
+            <g class="cartridge" transform="translate(42 344) rotate(36)">
+              <rect x="0" y="0" width="58" height="76" rx="5"></rect>
+              <circle cx="15" cy="18" r="6"></circle>
+              <circle cx="37" cy="18" r="6"></circle>
+              <circle cx="15" cy="40" r="6"></circle>
+              <circle cx="37" cy="40" r="6"></circle>
+              <line x1="45" y1="69" x2="58" y2="94"></line>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Timer controls">
+        <button class="control-button" type="button" id="startButton">
+          <span class="control-icon" aria-hidden="true">▶</span>
+          <span class="control-label">START</span>
+        </button>
+        <button class="control-button" type="button" id="pauseButton">
+          <span class="control-icon" aria-hidden="true">❚❚</span>
+          <span class="control-label">PAUSE</span>
+        </button>
+        <button class="control-button" type="button" id="stopButton">
+          <span class="control-icon" aria-hidden="true">■</span>
+          <span class="control-label">STOP</span>
+        </button>
+        <button class="control-button" type="button" id="clearButton">
+          <span class="control-icon clear-icon" aria-hidden="true">↻</span>
+          <span class="control-label">CLEAR</span>
+        </button>
+      </section>
+
+      <footer class="footer-mark" aria-hidden="true">
+        <span>STAY FOCUSED</span>
+        <i></i>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
